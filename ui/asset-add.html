@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Add Asset</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="brand">
+                <strong>Asset Management</strong>
+                <span>Thêm tài sản</span>
+            </div>
+            <div class="nav">
+                <a href="index.html">Home</a>
+                <a href="portfolio-list.html">Portfolio</a>
+                <a href="dashboard.html">Dashboard</a>
+            </div>
+        </div>
+
+        <div class="grid">
+            <div class="card" style="max-width: 980px; margin: 0 auto;">
+                <h1>Thêm tài sản (UC-06)</h1>
+                <p>Chọn loại tài sản và nhập thông tin cơ bản.</p>
+
+                <form class="form" onsubmit="return false;">
+                    <div>
+                        <label>Danh mục</label>
+                        <select>
+                            <option>Portfolio A</option>
+                            <option>Portfolio B</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label>Loại tài sản</label>
+                        <select>
+                            <option>Gold (UC-06.1)</option>
+                            <option>Securities (UC-06.2)</option>
+                            <option>Real Estate (UC-06.3)</option>
+                            <option>Savings (UC-06.4)</option>
+                        </select>
+                    </div>
+
+                    <div class="full">
+                        <label>Tên/Mã tài sản</label>
+                        <input type="text" placeholder="VD: SJC 9999 / VNM / Căn hộ Q7 / Sổ tiết kiệm" />
+                    </div>
+
+                    <div>
+                        <label>Số lượng / Số tiền</label>
+                        <input type="number" placeholder="0" />
+                    </div>
+                    <div>
+                        <label>Giá mua / Giá trị</label>
+                        <input type="number" placeholder="0" />
+                    </div>
+
+                    <div>
+                        <label>Ngày mua</label>
+                        <input type="date" />
+                    </div>
+                    <div>
+                        <label>Ghi chú</label>
+                        <input type="text" placeholder="Tuỳ chọn" />
+                    </div>
+
+                    <div class="full actions">
+                        <button type="submit">Lưu</button>
+                        <a class="btn secondary" href="portfolio-list.html">Quay về Portfolio</a>
+                    </div>
+                </form>
+
+                <div class="placeholder" style="margin-top: 12px;">
+                    Gợi ý fields theo loại (wireframe):
+                    Gold: trọng lượng/đơn vị · Securities: sàn/mã · Real Estate: địa chỉ/diện tích · Savings: lãi
+                    suất/kỳ hạn.
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

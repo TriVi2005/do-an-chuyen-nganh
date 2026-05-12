@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Login</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="brand">
+                <strong>Account Management</strong>
+                <span>Login</span>
+            </div>
+            <div class="nav">
+                <a href="index.html">Home</a>
+                <a href="register.html">Register</a>
+                <a href="forgot-password.html">Forgot Password</a>
+            </div>
+        </div>
+
+        <div class="grid">
+            <div class="card" style="max-width: 640px; margin: 0 auto;">
+                <h1>Đăng nhập</h1>
+                <p>Nhập thông tin để vào Dashboard.</p>
+
+                <form class="form" onsubmit="return false;">
+                    <div class="full">
+                        <label>Email</label>
+                        <input type="email" placeholder="you@example.com" />
+                    </div>
+                    <div class="full">
+                        <label>Mật khẩu</label>
+                        <input type="password" placeholder="••••••••" />
+                    </div>
+                    <div class="full actions">
+                        <button type="submit">Đăng nhập</button>
+                        <a class="btn secondary" href="dashboard.html">Vào Dashboard (wireframe)</a>
+                    </div>
+                </form>
+
+                <p style="margin-top: 14px;">
+                    Chưa có tài khoản? <a href="register.html">Đăng ký</a> ·
+                    Quên mật khẩu? <a href="forgot-password.html">Khôi phục</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Portfolio List</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="brand">
+                <strong>Portfolio Management</strong>
+                <span>Danh sách danh mục</span>
+            </div>
+            <div class="nav">
+                <a href="index.html">Home</a>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="portfolio-create.html">Create Portfolio</a>
+                <a href="asset-add.html">Add Asset</a>
+            </div>
+        </div>
+
+        <div class="grid">
+            <div class="card">
+                <h1>View Portfolio (UC-05)</h1>
+                <p>Chọn 1 danh mục để xem chi tiết.</p>
+
+                <div class="actions">
+                    <a class="btn" href="portfolio-create.html">Tạo danh mục (UC-04)</a>
+                </div>
+
+                <table class="table" style="margin-top: 12px;">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Created</th>
+                            <th>Total Value</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Portfolio A</td>
+                            <td>2026-05-01</td>
+                            <td>545,000,000</td>
+                            <td><a href="asset-add.html">Add Asset</a></td>
+                        </tr>
+                        <tr>
+                            <td>Portfolio B</td>
+                            <td>2026-05-05</td>
+                            <td>689,567,890</td>
+                            <td><a href="asset-add.html">Add Asset</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="placeholder" style="margin-top: 12px;">
+                    Placeholder: portfolio detail page có thể bổ sung sau; hiện dùng Add Asset để minh hoạ luồng.
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
