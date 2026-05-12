@@ -1,10 +1,10 @@
 # do-an-chuyen-nganh
 
-Bài tập: mô tả use case và wireframe UI (HTML tĩnh) cho ứng dụng **quản lý danh mục đầu tư**.
+Bài tập: mô tả use case và phác thảo giao diện (wireframe UI bằng HTML tĩnh) cho ứng dụng **quản lý danh mục đầu tư**.
 
 ## Tài liệu
-- Use cases: [docs/use-cases.md](docs/use-cases.md)
-- Wireframe spec: [docs/ui-wireframes.md](docs/ui-wireframes.md)
+- Use case: [docs/use-cases.md](docs/use-cases.md)
+- Wireframe UI: [docs/ui-wireframes.md](docs/ui-wireframes.md)
 
 ## Xem giao diện (wireframe)
 - Mở file [ui/index.html](ui/index.html) bằng trình duyệt.

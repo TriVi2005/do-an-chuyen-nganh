@@ -1,8 +1,8 @@
-# Wireframe UI — Ứng dụng Quản lý danh mục đầu tư
+# Wireframe UI — Ứng dụng quản lý danh mục đầu tư
 
-## 1) Màn hình chính
-- **Auth**: Login / Register / Forgot Password
-- **Sau đăng nhập**: Dashboard / Portfolio / Add Asset
+## 1) Các màn hình chính
+- Nhóm **tài khoản**: Đăng nhập / Đăng ký / Quên mật khẩu
+- Nhóm **chức năng chính (sau đăng nhập)**: Dashboard / Danh mục / Thêm tài sản
 
 ## 2) Sơ đồ điều hướng (navigation)
 ```mermaid
@@ -26,47 +26,44 @@ flowchart TD
 ## 3) Wireframe (mô tả bố cục)
 
 ### 3.1 Login
-- Logo/Title
-- Input: Email, Password
-- Button: Login
-- Links: Register, Forgot Password
+- Tiêu đề
+- Ô nhập: Email, Mật khẩu
+- Nút: Đăng nhập
+- Link: Đăng ký, Quên mật khẩu
 
 ### 3.2 Register
-- Inputs: Full name, Email, Password, Confirm password
-- Button: Create account
-- Link: Back to Login
+- Ô nhập: Họ tên, Email, Mật khẩu, Xác nhận mật khẩu
+- Nút: Tạo tài khoản
+- Link: Quay về Đăng nhập
 
 ### 3.3 Forgot Password
-- Input: Email
-- Button: Send reset link
-- Link: Back to Login
+- Ô nhập: Email
+- Nút: Gửi yêu cầu
+- Link: Quay về Đăng nhập
 
 ### 3.4 Dashboard
-- Header + navigation
-- Cards:
-  - Total Value
-  - Asset Allocation (placeholder chart)
-  - Trend Chart (placeholder)
-  - Performance Metrics (table/summary)
+- Header + thanh điều hướng
+- Các khối hiển thị:
+  - Tổng giá trị
+  - Cơ cấu tài sản (biểu đồ minh hoạ)
+  - Xu hướng theo thời gian (biểu đồ minh hoạ)
+  - Chỉ số hiệu suất (bảng/tóm tắt)
 
 ### 3.5 Portfolio List
-- Table danh mục: Name, Created date, Total value (placeholder)
-- Button: Create Portfolio
-- Click vào 1 dòng → Portfolio Detail
+- Bảng danh mục: Tên, Ngày tạo, Tổng giá trị (minh hoạ)
+- Nút: Tạo danh mục
+- Click 1 dòng → xem chi tiết danh mục (trong bài này chỉ cần mô tả, chưa bắt buộc làm trang chi tiết)
 
 ### 3.6 Create Portfolio
-- Inputs: Portfolio name, Description
-- Buttons: Save, Cancel
+- Ô nhập: Tên danh mục, Mô tả
+- Nút: Lưu, Huỷ
 
 ### 3.7 Add Asset
-- Select: Asset type (Gold / Securities / Real Estate / Savings)
-- Inputs (tối thiểu): Asset name/code, Quantity/Amount, Buy price/value, Date
-- Button: Save
+- Chọn loại tài sản: Vàng / Chứng khoán / Bất động sản / Tiết kiệm
+- Ô nhập (tối thiểu): Tên/mã, Số lượng/Số tiền, Giá mua/Giá trị, Ngày mua
+- Nút: Lưu
 
 ## 4) File giao diện HTML
-Các wireframe HTML tĩnh nằm trong thư mục `ui/`:
-- `ui/index.html`: trang menu link nhanh
-- `ui/login.html`, `ui/register.html`, `ui/forgot-password.html`
-- `ui/dashboard.html`, `ui/portfolio-list.html`, `ui/portfolio-create.html`, `ui/asset-add.html`
+Các wireframe HTML tĩnh nằm trong thư mục `ui/`.
 
-Mở file `ui/index.html` bằng trình duyệt để xem.
+Mở `ui/index.html` để đi qua các màn hình.
